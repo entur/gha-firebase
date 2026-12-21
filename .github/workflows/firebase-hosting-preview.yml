@@ -74,7 +74,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24.22.1
 
@@ -135,7 +135,7 @@ jobs:
 
       - name: Firebase deploy preview
         id: firebase-deploy-preview
-        uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.10.0 + node24 runtime (PR #450)
+        uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.10.0 + node24 runtime (PR #450)
         env:
           NPM_CONFIG_IGNORE_SCRIPTS: true
           NPM_CONFIG_MIN_RELEASE_AGE: 4
